@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visionforge"
+version = "0.1.0"
+description = "An open-source Python toolkit for computer vision development."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Halil Ibrahim Kiraz" }
+]
+
+keywords = [
+    "computer-vision",
+    "opencv",
+    "pytorch",
+    "deep-learning",
+    "machine-learning"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
