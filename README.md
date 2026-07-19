@@ -1,29 +1,35 @@
 # VisionForge
 
-VisionForge is an open-source Python toolkit designed to simplify computer vision development by providing reusable utilities for dataset preparation, visualization, evaluation, and training workflows.
-
-> ⚠️ VisionForge is currently under active development.
-
----
+An open-source Python toolkit for Computer Vision development.
 
 ## Features
 
-- Dataset preparation tools
-- Image processing utilities
-- Training helpers
-- Evaluation metrics
-- Visualization tools
+- Reproducibility utilities
+- Dataset management (coming soon)
+- Visualization tools (coming soon)
+- Metrics (coming soon)
+- Training utilities (coming soon)
 
----
+## Installation
 
-## Project Status
+```bash
+pip install visionforge
+```
 
-This project is currently in the early development stage.
+For development:
 
-The first stable release (`v0.1.0`) will focus on reusable utilities for computer vision projects.
+```bash
+pip install -e .
+```
 
----
+## Example
+
+```python
+from visionforge.utils.seed import seed_everything
+
+seed_everything(42)
+```
 
 ## License
 
-This project will be released under the MIT License.
+MIT License
